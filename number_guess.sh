@@ -1,7 +1,7 @@
 #!/bin/bash
 PSQL="psql --username=freecodecamp --dbname=number_guess -t --no-align -c"
 
-# Commit 2: add database setup
+# Commit 2: add username login
 
 # Ask for username
 echo "Enter your username:"
